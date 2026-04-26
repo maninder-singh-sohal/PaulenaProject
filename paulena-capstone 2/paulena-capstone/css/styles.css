@@ -1,0 +1,157 @@
+/* styles.css 
+   Project: 
+   Author: 
+   Date: 
+*/
+
+/*google font*/
+
+@import url('https://fonts.googleapis.com/css2?family=Lato:wght@300;400&family=Montserrat:wght@300;400&display=swap');
+
+/*main css*/
+
+
+* {
+   box-sizing: border-box;
+}
+
+img {
+   /*width: 100%;*/
+   display: block;
+}
+
+body {
+   background-color: ecd9c6;
+   font-family: 'Lato', sans-serif;
+/*   position:  absolute;
+   width: 100%;
+   top: 10%;*/
+   /*text-align: center;*/
+}
+
+
+.header {
+   /*border: 3px solid hotpink;*/
+   padding: 3%;
+   width: 100%;
+   margin: auto;
+   text-align: center;
+}
+
+.interview {
+   /*border:  2px solid gray;*/
+   background-color:  whitesmoke;
+   padding: 3%;
+   width:  70%;
+   margin: 20px auto;
+   box-shadow: 3px 3px 4px gray;
+}
+
+.interview p {
+   margin: auto;
+   padding: 20px;
+   width: 100%;
+   line-height: 1.6;
+   text-align: justify;
+}
+
+.teachingpic img {
+   width: 100%;
+}
+
+.teachingpic {
+   width: 50%;
+   float: left;
+   margin-right: 20px;
+   margin-bottom: 1px;
+}
+
+
+.floatingcap {
+ /*border: 2px solid hotpink;*/
+ text-align: center;
+ margin: auto;
+}
+
+.floatingcap p {
+   margin: auto;
+   padding: 1px;
+   width: 100%;
+   text-align: center;
+}
+
+.item {
+   padding: 1%;
+   width: 15%;
+   margin: 10px auto;
+   box-shadow: 3px 3px 3px 3px gray;
+   text-align: center;
+}
+
+.audiograms {
+   width:  100%;
+   margin: 20px auto;
+}
+
+.audiogrid {
+   display: grid;
+   grid-template-columns: repeat(5, 1fr);
+   grid-gap: 10px;
+   width: 100%;
+   margin: auto;
+   overflow: auto;
+}
+
+.person {
+   width:  100%;
+}
+
+.headshot {
+   position: relative;
+   text-align: center;
+   width: 100%;
+   object-fit: cover;
+}
+
+
+.headshot img {
+   width: 100%;
+   height: auto;
+   object-fit: cover;
+}
+
+.whyme {
+   background-color:  whitesmoke;
+   padding: 3%;
+   width:  70%;
+   margin:  auto;
+   box-shadow: 3px 3px 4px gray;
+}
+
+.whyme p {
+   margin: auto;
+   padding: 20px;
+   width: 100%;
+   line-height: 1.6;
+   text-align:  justify;
+}
+
+
+
+/*media query for responsive design */
+
+@media only screen and (max-width: 640px) {
+
+
+}
+
+
+
+
+
+
+
+
+
+
+
